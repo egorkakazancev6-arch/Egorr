@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Tech Сфера — Магазин</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="head">
+    <div class="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <button id="Themes"><img src="day.png" alt="Тема"></button>
+    <div class="mark">
+    <img src='logmark.png'>
+    </div>
+    <nav class="nav">
+        <a href="">Главная</a>
+        <a href="">Каталог</a>
+        <a href="">Отзывы</a>
+        <a href="#">Контакты</a>
+    </nav>
+    <div class="icons">
+        <button><img src="search.png" alt="Поиск"></button>
+        <button class='btn'><img src="person.png" alt="Профиль"></button>
+        <button><img src="shopping.png" alt="Корзина"></button>
+    </div>
+</header>
+
+<section class='new'>
+    <div class="container">
+        <h2>НОВИНКИ</h2>
+        <div class="device">
+            <h3>Грани Абсолютного Погружения</h3>
+            <p>Откройте для себя новую реальность с гарнитурой Vision Pro. Исключительный комфорт и непревзойдённая мощь процессоров М2.</p>
+            <button class="zakaz">Предзаказ →</button>
+        </div>
+        <div class="vis">
+            <img src="m2..png" alt="Устройство Vision Pro" class="plav"/>
+        </div>
+    </div>
+</section>
+
+<div class="all">
+  <section class="hits">
+    <h4>Категории</h4>
+    <div class="filters">
+      <ul>
+        <li><input type="checkbox" id="category_1" checked><label for="category_1">Смартфоны</label></li>
+        <li><input type="checkbox" id="category_2" checked><label for="category_2">Ноутбуки</label></li>
+        <li><input type="checkbox" id="category_3" checked><label for="category_3">Планшеты</label></li>
+      </ul>
+      <h4>Цена, Р</h4>
+      <input type="range" min="10000" max="200000">
+      <h4>Бренды</h4>
+      <ul>
+        <li><input type="checkbox" id="brand_1" checked><label for="brand_1">Apple</label></li>
+        <li><input type="checkbox" id="brand_2" checked><label for="brand_2">Samsung</label></li>
+        <li><input type="checkbox" id="brand_3" checked><label for="brand_3">Asus</label></li>
+        <li><input type="checkbox" id="brand_4" checked><label for="brand_4">Google</label></li>
+        <li><input type="checkbox" id="brand_5" checked><label for="brand_5">Poco</label></li>
+        <li><input type="checkbox" id="brand_6" checked><label for="brand_6">Sony</label></li>
+      </ul>
+      <button class="apply-btn">Применить</button>
+    </div>
+  </section>
+
+<div class="products-grid">
+  <div class="card">
+    <div class="img">
+      <img src="Samsung Galaxy A37 256 ГБ Awesome Lavender.jpg" alt="Samsung Galaxy A37 256 ГБ Awesome Lavender">
+    </div>
+    <div class="cont">
+      <h3 class="title">Samsung Galaxy A37 256 ГБ Awesome Lavender</h3>
+      <p class="opis">Смартфон с 6.7" AMOLED‑экраном, 8 ГБ ОЗУ, тройной камерой 50 МП, защитой IP67, работает на Android 14</p>
+      <div class="pricebl">
+        <span class="price">24 990 ₽</span>
+        <span class="old-price">32 990 ₽</span> 
+      </div>
+      <button class="add">В корзину</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="img">
+      <img src="Apple Watch Ultra 3 (2025) Black Titanium, 49 мм.jpg" alt="Apple Watch Ultra 3 (2025) Black Titanium, 49 мм">
+    </div>
+    <div class="cont">
+      <h3 class="title">Apple Watch Ultra 3 (2025) Black Titanium, 49 мм</h3>
+      <p class="opis">Умные часы с титановым корпусом, OLED‑дисплеем 49 мм, мониторингом здоровья, автономностью до 72 часов, водонепроницаемостью 100 м</p>
+      <div class="pricebl">
+        <span class="price">59 990 ₽</span>
+        <span class="old-price">69 990 ₽</span>
+      </div>
+      <button class="add">В корзину</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="img">
+      <img src="Apple iPhone 17 Pro Max, 1ТБ.jpg" alt="Apple iPhone 17 Pro Max, 1ТБ">
+    </div>
+    <div class="cont">
+      <h3 class="title">Apple iPhone 17 Pro Max, 1 ТБ</h3>
+      <p class="opis">Флагманский смартфон с 6.9" ProMotion‑дисплеем, тройной камерой 48 МП с LiDAR, A18 Bionic, титановым корпусом</p>
+      <div class="pricebl">
+        <span class="price">129 990 ₽</span>
+        <span class="old-price">149 990 ₽</span>
+      </div>
+      <button class="add">В корзину</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="img">
+      <img src="Apple iPhone 15,512 ГБ.jpg" alt="Apple iPhone 15,512 ГБ">
+    </div>
+    <div class="cont">
+      <h3 class="title">Apple iPhone 15, 512 ГБ</h3>
+      <p class="opis">Смартфон с 6.1" Super Retina XDR дисплеем, двойной камерой 48 МП, A16 Bionic, USB‑C, защитой Ceramic Shield</p>
+      <div class="pricebl">
+        <span class="price">79 990 ₽</span>
+        <span class="old-price">89 990 ₽</span>
+      </div>
+      <button class="add">В корзину</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="img">
+      <img src="Игровая приставка Sony PlayStation 5 Pro.jpg" alt="Игровая приставка Sony PlayStation 5 Pro">
+    </div>
+    <div class="cont">
+      <h3 class="title">Игровая приставка Sony PlayStation 5 Pro</h3>
+      <p class="opis">Игровая консоль с SSD 2 ТБ, поддержкой 8K‑игр, графическим процессором RDNA 3, обратной совместимостью с PS5</p>
+      <div class="pricebl">
+        <span class="price">64 990 ₽</span>
+        <span class="old-price">74 990 ₽</span>
+      </div>
+      <button class="add">В корзину</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="img">
+      <img src="Galaxy Tab S8 Ultra Wi-Fi, 512 ГБ.jpg" alt="Samsung Galaxy Tab S8 Ultra Wi‑Fi, 512 ГБ">
+    </div>
+    <div class="cont">
+      <h3 class="title">Samsung Galaxy Tab S8 Ultra Wi‑Fi, 512 ГБ</h3>
+      <p class="opis">Планшет с 14.6" Dynamic AMOLED 2X экраном, Snapdragon 8 Gen 1, S‑Pen в комплекте, стереодинамиками AKG, поддержкой DeX</p>
+      <div class="pricebl">
+        <span class="price">79 990 ₽</span>
+        <span class="old-price">89 990 ₽</span>
+      </div>
+      <button class="add">В корзину</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="img">
+      <img src="Apple iPad Pro 11 (M5, 2025) Wi–Fi 256 ГБ.jpg" alt="Apple iPad Pro 11 (M5, 2025) Wi‑Fi, 256 ГБ">
+    </div>
+    <div class="cont">
+      <h3 class="title">Apple iPad Pro 11 (M5, 2025) Wi‑Fi, 256 ГБ</h3>
+      <p class="opis">Планшет с 11" Liquid Retina дисплеем, чипом M5, Face ID, поддержкой Apple Pencil 3‑го поколения, 12 МП камерой с Center Stage</p>
+      <div class="pricebl">
+        <span class="price">84 990 ₽</span>
+        <span class="old-price">94 990 ₽</span>
+      </div>
+      <button class="add">В корзину</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="img">
+      <img src="Galaxy Tab S8 5G, 256 ГБ.jpg" alt="Samsung Galaxy Tab S8 5G, 256 ГБ">
+    </div>
+    <div class="cont">
+      <h3 class="title">Samsung Galaxy Tab S8 5G, 256 ГБ</h3>
+      <p class="opis">Планшет с 11" TFT экраном, Snapdragon 8 Gen 1, поддержкой 5G, S‑Pen, защитой IP68, режимом DeX для продуктивной работы</p>
+      <div class="pricebl">
+        <span class="price">59 990 ₽</span>
+        <span class="old-price">69 990 ₽</span>
+      </div>
+      <button class="add">В корзину</button>
+    </div>
+  </div>
+  <div class="card">
+  <div class="img">
+    <img src="Наушники Sony WH‑1000XM6.png" alt="Наушники Sony WH-1000XM6">
+  </div>
+  <div class="cont">
+    <h3 class="title">Наушники Sony WH-1000XM6</h3>
+    <p class="opis">Беспроводные наушники с активным шумоподавлением, 35 ч автономной работы, поддержкой LDAC, адаптивным управлением звуком, влагозащитой IPX4, подключением к двум устройствам одновременно</p>
+    <div class="pricebl">
+      <span class="price">24 990 ₽</span>
+      <span class="old-price">29 990 ₽</span>
+    </div>
+    <button class="add">В корзину</button>
+  </div>
+</div>
+
+<div class="card">
+  <div class="img">
+    <img src="Ноутбук ASUS ROG Strix G18 (2025), 1 ТБ.png" alt="Ноутбук ASUS ROG Strix G18 (2025), 1 ТБ">
+  </div>
+  <div class="cont">
+    <h3 class="title">Ноутбук ASUS ROG Strix G18 (2025), 1 ТБ</h3>
+    <p class="opis">Игровой ноутбук с 18" QHD+ экраном 240 Гц, Intel Core i9, NVIDIA RTX 4080, 32 ГБ ОЗУ, клавиатурой с RGB‑подсветкой, системой охлаждения с тремя вентиляторами</p>
+    <div class="pricebl">
+      <span class="price">189 990 ₽</span>
+      <span class="old-price">219 990 ₽</span>
+    </div>
+    <button class="add">В корзину</button>
+  </div>
+</div>
+</div>
+</div>
+
+    <section class="client-reviews">
+  <h2>Что говорят клиенты</h2>
+  <p>Более 10,000 довольных покупателей по всей стране</p>
+
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="user-avatar">
+        <img src="ser.png" alt="Алексей">
+      </div>
+      <div class="user-info">
+        <h3>Алексей Смирнов</h3>
+        <div class="rating" style="--rating: 5">⭐⭐⭐⭐⭐</div>
+      </div>
+      <p>«Отличный магазин, доставили новый iPhone в день заказа. Аппарат оригинальный, упаковка не вскрыта, всё работает супер! Очень порадовал сервис курьера.»</p>
+    </div>
+
+    <div class="review-card">
+      <div class="user-avatar">
+        <img src="ser.png" alt="Мария">
+      </div>
+      <div class="user-info">
+        <h3>Мария Волкова</h3>
+        <div class='rating' style='--rating: 4'>⭐⭐⭐⭐☆</div>
+      </div>
+      <p>«Брала игровой ноутбук ASUS для работы с графикой. Очень помог консультант в чате с выбором комплектации. Сняла одну звезду за задержку доставки на час.»</p>
+    </div>
+
+    <div class="review-card">
+      <div class="user-avatar">
+        <img src="ser.png" alt="Иван">
+      </div>
+      <div class="user-info">
+        <h3>Иван Дмитриев</h3>
+        <div class='rating' style='--rating: 5'>⭐⭐⭐⭐⭐</div>
+      </div>
+      <p>«Цены здесь реально ниже, чем в крупных оффлайн сетях, при этом гарантия официальная. Покупаю тут уже третий гаджет (часы, наушники, теперь планшет). Рекомендую!»</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+        <div class="block">
+            <div class="logo">
+                <h3>Tech Сфера</h3>
+                <p>Крупнейший маркетплейс сертифицированной электроники.<br>Передовые технологии с доставкой до двери.</p>
+            </div>
+
+            <div class="info">
+                <h4>О компании</h4>
+                <ul>
+                    <li><a href="#">О нас</a></li>
+                    <li><a href="#">Вакансии</a></li>
+                    <li><a href="#">Новости</a></li>
+                    <li><a href="#">Контакты</a></li>
+                </ul>
+            </div>
+
+            
+            <div class="info">
+                <h4>Помощь</h4>
+                <ul>
+                    <li><a href="#">Доставка и оплата</a></li>
+                    <li><a href="#">Гарантия</a></li>
+                    <li><a href="#">Возврат товара</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            
+            <div class="info">
+                <h4>Будь в курсе скидок</h4>
+                <p>Подпишись на рассылку, чтобы первыми узнавать о новинках.</p>
+                <form>
+                    <input type="email" placeholder="Ваш E-mail">
+                    <button type="submit">Подписаться</button>
+                </form>
+            </div>
+        </div>
+
+        
+        <div class="foot">
+            <div class="block">
+                <p>© 2023 TechСфера. Все права защищены.</p>
+                <div class="links">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
